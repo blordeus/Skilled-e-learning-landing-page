@@ -1,45 +1,41 @@
 # Frontend Mentor - Skilled e-learning landing page solution
 
-This is a solution to the [Skilled e-learning landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/skilled-elearning-landing-page-S1ObDrZ8q). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
-
-## Table of contents
-
-* [Overview](#overview)
-    * [The challenge](#the-challenge)
-    * [Screenshot](#screenshot)
-    * [Links](#links)
-* [My process](#my-process)
-    * [Built with](#built-with)
-* [Author](#author)
+A polished, responsive implementation of the [Skilled e-learning landing page challenge](https://www.frontendmentor.io/challenges/skilled-elearning-landing-page-S1ObDrZ8q).
 
 ## Overview
 
-### The challenge
+This refresh focuses on improving visual hierarchy and overall presentation so the page no longer feels cramped on desktop or mobile.
 
-Users should be able to:
+### What was improved
 
-* View the optimal layout depending on their device's screen size
-* See hover states for interactive elements
+- Rebuilt the layout using semantic sections (`header`, `main`, `footer`) and a centered container system.
+- Redesigned spacing and typography for stronger readability and more consistent rhythm.
+- Added elevated card styling, cleaner button treatments, and refined gradients for a more professional look.
+- Improved responsive behavior for hero artwork and course grid at tablet/desktop breakpoints.
+- Added accessibility polish (focus-visible states, clearer button labels) and reduced-motion friendly behavior.
+- Applied small performance-minded tweaks (`loading="lazy"` + `decoding="async"` on course icons).
 
-### Screenshot
-<br>
-### Links
+## Tech stack
 
-* Solution URL: [Solution](https://github.com/blordeus/Skilled-e-learning-landing-page.git)
-* Live Site URL: [Live Site](https://blordeus.github.io/Skilled-e-learning-landing-page/)
+- HTML5
+- CSS3 (custom properties, Grid, Flexbox, responsive media queries)
 
-## My process
+## Run locally
 
-### Built with
+1. Clone the repository.
+2. Open `index.html` directly in your browser, or run a local server:
 
-* Semantic HTML5 markup
-* CSS custom properties
-* Flexbox
-* CSS Grid
-* Mobile-first workflow
-* Tailwind CSS
+```bash
+python3 -m http.server 4173
+```
+
+Then visit `http://127.0.0.1:4173`.
+
+## Links
+
+- Solution URL: https://github.com/blordeus/Skilled-e-learning-landing-page
+- Live Site URL: https://blordeus.github.io/Skilled-e-learning-landing-page/
 
 ## Author
 
-* Frontend Mentor - [@blordeus](https://www.frontendmentor.io/profile/blordeus)
-* Twitter - [@bryancreates](https://www.twitter.com/bryancreates)
+- Frontend Mentor - [@blordeus](https://www.frontendmentor.io/profile/blordeus)
